@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light;
+  --bg: #fbf8f3;
+  --surface: #ffffff;
+  --surface-soft: #f4eee6;
+  --ink: #1c1713;
+  --muted: #5e554c;
+  --subtle: #74685d;
+  --line: #e8dfd5;
+  --accent: #a8401f;
+  --accent-strong: #8b3218;
+  --accent-soft: #f7e8df;
+  --badge-released-fg: #14532d;
+  --badge-released-bg: #dcf1e3;
+  --badge-beta-fg: #1e3a8a;
+  --badge-beta-bg: #dde7fb;
+  --badge-development-fg: #7a3e00;
+  --badge-development-bg: #fcebc6;
+  --badge-archived-fg: #44403c;
+  --badge-archived-bg: #e9e5e0;
+  --radius: 20px;
+  --shadow: 0 12px 36px rgb(42 26 15 / 7%);
+  --content: 72rem;
+  --step-1: 0.75rem;
+  --step-2: 1rem;
+  --step-3: 1.5rem;
+  --step-4: 2rem;
+  --step-5: 3rem;
+  --step-6: 4rem;
+  font-family: "Inter Variable", Inter, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", "Noto Sans CJK JP", system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14110e;
+  --surface: #1e1a16;
+  --surface-soft: #28221c;
+  --ink: #f4eee7;
+  --muted: #b3a99e;
+  --subtle: #91877d;
+  --line: #3a3129;
+  --accent: #f0956f;
+  --accent-strong: #ffb18f;
+  --accent-soft: #38241c;
+  --badge-released-fg: #8fe0a8;
+  --badge-released-bg: #173324;
+  --badge-beta-fg: #a9c4ff;
+  --badge-beta-bg: #1b2a52;
+  --badge-development-fg: #f7cd86;
+  --badge-development-bg: #3f2b0c;
+  --badge-archived-fg: #cfc8c0;
+  --badge-archived-bg: #35302b;
+  --shadow: 0 12px 36px rgb(0 0 0 / 22%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    color-scheme: dark;
+    --bg: #14110e;
+    --surface: #1e1a16;
+    --surface-soft: #28221c;
+    --ink: #f4eee7;
+    --muted: #b3a99e;
+    --subtle: #91877d;
+    --line: #3a3129;
+    --accent: #f0956f;
+    --accent-strong: #ffb18f;
+    --accent-soft: #38241c;
+    --badge-released-fg: #8fe0a8;
+    --badge-released-bg: #173324;
+    --badge-beta-fg: #a9c4ff;
+    --badge-beta-bg: #1b2a52;
+    --badge-development-fg: #f7cd86;
+    --badge-development-bg: #3f2b0c;
+    --badge-archived-fg: #cfc8c0;
+    --badge-archived-bg: #35302b;
+    --shadow: 0 12px 36px rgb(0 0 0 / 22%);
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "soup-company-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit",
+    "build": "node scripts/clean.mjs && npm run typecheck && node scripts/assemble.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "test": "vitest run",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.56.1",
+    "typescript": "5.8.3",
+    "vite": "6.4.1",
+    "vitest": "3.2.4"
+  }
+}

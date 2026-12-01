@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore the projects and tools." />
+    <meta name="theme-color" content="#FBF8F3" />
+    <link rel="preload" href="./site.json" as="fetch" crossorigin />
+    <link rel="preload" href="./src/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./src/styles/main.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23A8401F'/%3E%3Cpath d='M12 14h16v3H12zm0 6h16v3H12zm0 6h10v3H12z' fill='white'/%3E%3C/svg%3E" />
+    <script>
+      (() => {
+        try {
+          const choice = localStorage.getItem('site-theme');
+          if (choice === 'light' || choice === 'dark') {
+            document.documentElement.dataset.theme = choice;
+          }
+        } catch {
+          // Storage can be unavailable in private browsing; system colors remain usable.
+        }
+      })();
+    </script>
+    <title>Projects</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="app">
+      <main id="main" class="loading-shell" aria-live="polite">
+        <p class="eyebrow">Loading</p>
+        <div class="loading-mark" aria-hidden="true"></div>
+      </main>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
