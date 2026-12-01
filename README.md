@@ -2,6 +2,8 @@
 
 A static, data-driven company website for Soup. It introduces the company to non-technical visitors, shows every project on one page, and gives each project a complete detail page. All company and project copy is loaded at runtime from `./site.json`; the compiled application contains interface labels only.
 
+deployed website: https://soup-frontend-kappa.vercel.app/
+
 ## Run locally
 
 Node.js 20+ is recommended. Install the pinned development dependencies and start Vite:
